@@ -13,6 +13,12 @@ To run the PrivaSee dashboard:
 make run-frontend
 ```
 
+To access the dashboard, point your browser to:
+
+```
+http://<ip address or dns name>:15000/
+```
+
 Cleaning up
 To clean the PrivaSee environment:
 
